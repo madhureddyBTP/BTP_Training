@@ -1,0 +1,9 @@
+@EndUserText.label: 'Transaction Sales App - OData Version 4 - Special UI'
+define service ZVKJUN01_SD_TRANS_V4 {
+  expose ZVKJUN01_CR_SO;
+  expose ZVKJUN01_CI_SOIT;
+  expose ZVKJUN01_I_CUST;
+  expose ZVKJUN01_I_PROD;
+  expose ZVKJUN01_I_DLSH;
+  expose ZVKJUN01_I_INV;
+}
